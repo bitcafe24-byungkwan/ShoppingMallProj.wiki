@@ -647,4 +647,33 @@
 ![ERD](https://github.com/bitcafe24-byungkwan/ShoppingMallProj/blob/upload_docs/assets/%5BPROJ%5DSHOP_ERD.PNG)
 
 ### 개인정보 암호화 전략
-// todo
+
+#### **애플리케이션 성능 분석 후 아래 전략 방안 후보들을 종합적으로 사용**
+
+##### 1안) [Database Plugin](https://mariadb.com/kb/ko/encryption-plugins/) 적용
+
+- 프로젝트에 사용 예정인 Maria DB 에 plugin 적용하여 암호화 책임을 DBMS에 넘김
+- 예상 장점 : 책임을 믿을 수 있는 DB서버에 넘겨버리면서 오는 안도감.
+- 예상 단점 : DB서버의 성능 저하
+
+
+
+##### 2안) 암호화 라이브러리 이용
+
+- Jaspyt 등 암호화 관련 라이브러리 이용하여 Web Server에서 처리
+- 예상 장점 : 상대적으로 다중화가 힘든 DB서버의 부하를 줄일 수 있음.
+- 예상 단점 : 종속성이 높아 질거 같다.
+
+
+
+##### 3안) 서비스 계층에서 직접 구현
+
+- Application 서비스 계층에서 암호화 로직 구현
+- 예상 장점 : 뿌듯함 조금, 약간의 암호학 관련 지식을 얻을 수 있지 않을까 하는 기대감 조금
+- 예상 단점 : 낮은 성능, 신뢰성, 생산 효율 저하
+
+##### 4안) DBMS 기본 암호화 기능 이용
+
+- DBMS 에서 제공하는 기본적인 기능 이용
+- 예상 장점 : 생산성
+- 예상 단점 : 불안
