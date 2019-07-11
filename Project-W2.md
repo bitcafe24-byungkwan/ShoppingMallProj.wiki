@@ -87,7 +87,6 @@
 <img src="https://github.com/bitcafe24-byungkwan/ShoppingMallProj/blob/upload_docs/assets/sds/sd_product_modify.png" width="70%">
 </details>
 
--------
 <details>
   <summary> <a>상품 검색</a> </summary>
 <detailse>
