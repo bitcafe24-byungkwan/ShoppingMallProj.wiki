@@ -87,5 +87,54 @@
 <img src="https://github.com/bitcafe24-byungkwan/ShoppingMallProj/blob/upload_docs/assets/sds/sd_product_modify.png" width="70%">
 </details>
 
+-------
+<details>
+  <summary> <a>상품 검색</a> </summary>
+<detailse>
+<img src="https://github.com/bitcafe24-byungkwan/ShoppingMallProj/blob/upload_docs/assets/sds/sd_product_search.png" width="70%">
+</details>
+
+<details>
+  <summary> <a>상품 조회</a> </summary>
+<detailse>
+<img src="https://github.com/bitcafe24-byungkwan/ShoppingMallProj/blob/upload_docs/assets/sds/sd_product_list.png" width="70%">
+</details>
+
+<details>
+  <summary> <a>상품 상세정보</a> </summary>
+<detailse>
+<img src="https://github.com/bitcafe24-byungkwan/ShoppingMallProj/blob/upload_docs/assets/sds/sd_product_detail_check.png" width="70%">
+</details>
+
+<details>
+  <summary> <a>장바구니 추가</a> </summary>
+<detailse>
+<img src="https://github.com/bitcafe24-byungkwan/ShoppingMallProj/blob/upload_docs/assets/sds/sd_product_add.png" width="70%">
+</details>
+
+<details>
+  <summary> <a>장바구니 삭제</a> </summary>
+<detailse>
+<img src="https://github.com/bitcafe24-byungkwan/ShoppingMallProj/blob/upload_docs/assets/sds/sd_bucket_delete.png" width="70%">
+</details>
+
+<details>
+  <summary> <a>장바구니 조회</a> </summary>
+<detailse>
+<img src="https://github.com/bitcafe24-byungkwan/ShoppingMallProj/blob/upload_docs/assets/sds/sd_bucket_list.png" width="70%">
+</details>
+
+<details>
+  <summary> <a>상품 주문</a> </summary>
+<detailse>
+<img src="https://github.com/bitcafe24-byungkwan/ShoppingMallProj/blob/upload_docs/assets/sds/sd_order.png" width="70%">
+</details>
+
+<details>
+  <summary> <a>상품 결제</a> </summary>
+<detailse>
+<img src="https://github.com/bitcafe24-byungkwan/ShoppingMallProj/blob/upload_docs/assets/sds/sd_payment.png" width="70%">
+</details>
+
 # API docs
 // TODO : using swagger 2.0
