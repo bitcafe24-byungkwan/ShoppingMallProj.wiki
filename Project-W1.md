@@ -5,7 +5,7 @@
 ### Use case specification
 
 
-<details>
+<details open="open">
   <summary> <a>상품/진열 관리</a> </summary>
 
 유스케이스 명 : **상품/진열 관리**
