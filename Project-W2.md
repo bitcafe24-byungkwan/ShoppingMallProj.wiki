@@ -3,7 +3,7 @@
 
 # Sequence diagram
 
-<details>
+<details open="open">
   <summary> <a>ID 중복 체크</a> </summary>
 <detailse>
 <img src="https://github.com/bitcafe24-byungkwan/ShoppingMallProj/blob/upload_docs/assets/sds/sd_id_dup_check.png" width="70%">
