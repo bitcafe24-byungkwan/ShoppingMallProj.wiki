@@ -137,4 +137,4 @@
 
 # API docs
 
-<a href="https://github.com/bitcafe24-byungkwan/ShoppingMallProj/blob/upload_docs/assets/Swagger%20UI.htm">swagger</a>
+<a href="http://htmlpreview.github.io/?https://github.com/bitcafe24-byungkwan/ShoppingMallProj/blob/upload_docs/assets/Swagger%20UI.htm">swagger</a>
